@@ -1,0 +1,13 @@
+# API key - DO NOT COMMIT
+subdl/api_key.txt
+
+# Downloaded files
+subdl.zip
+*.srt
+
+# VLC userdata
+userdata/
+
+# OS files
+.DS_Store
+Thumbs.db
